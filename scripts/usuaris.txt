@@ -1,0 +1,5 @@
+# Fitxer d'exemple per a alta_massiva.sh (format nom_usuari:contrasenya)
+anna:Anna2026!
+bernat:Bernat2026!
+carla:Carla2026!
+david:David2026!
