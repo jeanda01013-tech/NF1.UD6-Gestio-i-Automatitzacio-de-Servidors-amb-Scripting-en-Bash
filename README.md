@@ -50,8 +50,8 @@ l'automatització de tasques del sistema.
 ## Instal·lació
 
 ```bash
-git clone <url-del-repositori>
-cd <repositori>/scripts
+git clone https://github.com/jeanda01013-tech/NF1.UD6-Gestio-i-Automatitzacio-de-Servidors-amb-Scripting-en-Bash.git
+cd NF1.UD6-Gestio-i-Automatitzacio-de-Servidors-amb-Scripting-en-Bash/scripts
 chmod +x *.sh
 ```
 
